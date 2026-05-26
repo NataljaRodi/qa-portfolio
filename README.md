@@ -29,7 +29,7 @@ I am currently looking for a Junior QA / Software Tester role where I can contri
 👉 [View my CV on GitHub](./resume.md)
 
 📥 **CV (PDF)**  
-👉 [Download CV (PDF)](https://drive.google.com/file/d/1P3uNGK3JFntn4p9CmgTqV-blXLYhTspc/view?usp=sharing)
+👉 [Download CV (PDF)](https://drive.google.com/file/d/1_zc9P_eqaDyhZBBYumjVjCPtupu9y7C-/view?usp=sharing)
 
 🔗 **LinkedIn**  
 👉 [linkedin.com/in/nathalierodi](https://www.linkedin.com/in/nathalierodi/)
