@@ -1,9 +1,10 @@
-# QA Engineer portfolio
-Welcome to my GitHub portfolio.
+# QA Engineer Portfolio
 
-I am a Junior QA Engineer based in Helsinki, Finland. My main focus is manual testing of web and mobile applications, API testing with Postman, test documentation, bug reporting, and basic SQL. I am also actively developing my test automation skills with Playwright and TypeScript.
-This portfolio includes examples from QA courses, internship practice, self-study, crowdtesting tasks, and a team automation training project.
-I am continuously improving my skills and gradually expanding this portfolio as I learn new tools and techniques.
+Welcome to my QA portfolio.
+
+I am a Junior QA Engineer based in Helsinki, Finland, with hands-on experience in manual web and mobile testing, API testing with Postman/Swagger, test documentation, bug reporting, basic SQL, and UI test automation practice with Playwright and TypeScript.
+This portfolio includes selected examples from my QA internship, freelance/crowdtesting experience, SQL practice, and a completed team automation project focused on Jenkins UI testing with Playwright.
+My strongest areas are structured test documentation, requirements analysis, clear bug reporting, API validation, and practical QA work based on real user flows.
 
 ## 📌 Table of Contents
 - [About Me](#about-me)
@@ -20,10 +21,8 @@ I am continuously improving my skills and gradually expanding this portfolio as 
 ## About me
 I am a Junior QA Engineer and a career changer, currently building my career in software testing.
 I came to QA after working in a different field and found that testing suits me because it combines analytical thinking, structure, attention to detail, and practical problem-solving.
-I have completed QA courses and an internship, where I worked with manual testing of web and mobile applications, API testing, test documentation, bug reporting, and basic data validation.
-I also have experience with freelance and crowdtesting tasks, where I tested real products, followed test scenarios, and reported issues according to given requirements.
-At the moment, my main focus is manual QA, API testing, and improving my automation skills with Playwright and TypeScript.
-
+I have practical experience from a QA internship, freelance/crowdtesting tasks, and a completed team automation project with Playwright and TypeScript. My experience includes manual web and mobile testing, API testing with Postman and Swagger, test documentation, bug reporting, basic SQL checks, Git, GitHub, Pull Requests, and code review.
+I am currently looking for a Junior QA / Software Tester role where I can contribute to product quality and continue growing in test automation.
 
  ## Resume
  📄 **CV (Markdown)**  
@@ -40,31 +39,53 @@ At the moment, my main focus is manual QA, API testing, and improving my automat
 ### Testing
 
 - Manual testing of web and mobile applications
-- Functional, regression, exploratory, and smoke testing
-- Test case and checklist creation
-- Bug reporting with clear steps to reproduce
-- Requirements analysis
-- API testing with Postman
-- Basic database validation
-- Basic SQL
+- Functional, regression, smoke, and exploratory testing
+- Test cases, checklists, and test scenarios
+- Requirements analysis and acceptance criteria review
+- Bug reporting with clear steps to reproduce, expected/actual results, and evidence
+- Basic data validation with SQL
+
+### API and Data
+
+- REST API testing with Postman and Swagger
+- JSON response validation
+- Status code validation
+- Basic SQL queries
+- DBeaver
+
+### Test Automation
+
+- Playwright with TypeScript
+- UI locators and assertions
+- `beforeEach` setup
+- Test data organization
+- Basic automated UI test structure
+- Git branches, Pull Requests, and code review workflow
 
 ### Tools
 
 - Jira
+- Git / GitHub
 - Postman
 - Swagger
-- GitHub / Git
-- DevTools
+- Chrome DevTools
 - DBeaver
 - Figma
 - Playwright
-- TypeScript basics
-
+- 
 ## Courses
 
-Completed a Software Testing course and a Git/GitHub Fundamentals course.
+**Software Testing Course** — completed  
+  Covered manual testing fundamentals, test documentation, bug reporting, API testing basics, SQL basics, and Agile/Scrum workflow.
 
-Currently learning **JavaScript for test automation** at RedRover School and building automated tests using **Playwright**.
+**Git and GitHub Fundamentals** — completed  
+  Practiced basic Git workflow, GitHub repositories, branches, commits, and Pull Requests.
+
+**JavaScript / TypeScript Test Automation with Playwright** — completed  
+  Completed a team automation training project focused on Jenkins UI testing with Playwright and TypeScript. Practiced UI locators, assertions, test data      organization, `beforeEach` setup, Git branches, Pull Requests, and code review.
+
+**Software Testing Automation using Robot Framework — Metropolia University of Applied Sciences** — ongoing  
+  Currently learning Robot Framework for test automation and planning to add a small Robot Framework project to this portfolio.
 
 ### Abra Market QA Project
 
