@@ -12,9 +12,9 @@ nathalierodi94@gmail.com
 
 ## Professional Summary
 
-Junior QA Engineer with practical experience in manual testing of web and mobile applications, API testing with Postman, test documentation, bug reporting, and basic SQL.
-Experienced in functional, regression, exploratory, and smoke testing. Able to create test cases and checklists, report defects with clear reproduction steps, validate API responses, and analyze requirements.
-Currently developing test automation skills with Playwright and TypeScript through a team training project focused on Jenkins UI testing. Familiar with GitHub workflow, branches, Pull Requests, and code review.
+Junior QA Engineer with practical experience in manual web/mobile testing, API testing with Postman, test documentation, bug reporting, and basic SQL.
+Experienced in functional, regression, exploratory, and smoke testing; able to create test cases and checklists, validate API responses, and report defects with clear reproduction steps.
+Completed a team automation project focused on Jenkins UI testing with Playwright and TypeScript, using GitHub workflow, branches, Pull Requests, and code review.
 
 ---
 
@@ -158,7 +158,7 @@ Metropolia University of Applied Sciences
 
 ### JavaScript / TypeScript Test Automation Practice  
 RedRover School  
-Ongoing
+Completed
 
 Focus:
 
