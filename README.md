@@ -13,9 +13,9 @@ My strongest areas are structured test documentation, requirements analysis, cle
 - [Courses](#courses)
 - [Examples Of My Work](#projects)
   - [Abra Market QA Project](#abra-market-qa-project)
-  - [Team QA Automation Project — Jenkins UI with Playwright](#team-qa-automation-project--jenkins-ui-with-playwright) (in progress)
+  - [Team QA Automation Project — Jenkins UI with Playwright](#team-qa-automation-project--jenkins-ui-with-playwright) 
   - [SQL Practice](#sql)
-  - [Crowdtesting Experience (uTest)](#utest--freelance) (in progress)
+  - [Crowdtesting Experience (uTest)](#utest--freelance)
 - [Course Work](#course-work) (archive)
     
 ## About me
