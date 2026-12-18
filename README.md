@@ -31,8 +31,7 @@ Most recently, I explored accessibility testing after discovering a text contras
 👉 [View my CV on GitHub](./resume.md)
 
 📥 **CV (PDF)**  
-👉 [Download CV (PDF)](https://drive.google.com/file/d/1_zc9P_eqaDyhZBBYumjVjCPtupu9y7C-/view?usp=sharing)
-
+👉 [Download CV (PDF)]([https://drive.google.com/file/d/1i0RGs_ngL9h7n7u8TpTRIKOnTk1OCik7/view?usp=sharing])
 🔗 **LinkedIn**  
 👉 [linkedin.com/in/nathalierodi](https://www.linkedin.com/in/nathalierodi/)
 
