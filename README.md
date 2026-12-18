@@ -1,10 +1,10 @@
 # QA Engineer Portfolio
 
-Welcome to my QA portfolio.
+Hi, I'm Natalja, a Junior QA Engineer based in Helsinki, Finland.
 
-I am a Junior QA Engineer based in Helsinki, Finland, with hands-on experience in manual web and mobile testing, API testing with Postman/Swagger, test documentation, bug reporting, basic SQL, and UI test automation practice with Playwright and TypeScript.
-This portfolio includes selected examples from my QA internship, freelance/crowdtesting experience, SQL practice, and a completed team automation project focused on Jenkins UI testing with Playwright.
-My strongest areas are structured test documentation, requirements analysis, clear bug reporting, API validation, and practical QA work based on real user flows.
+I have hands-on experience in manual web and mobile testing through a QA internship and freelance testing projects. My experience also includes REST API testing, basic SQL and test automation practice with Playwright and TypeScript.
+This portfolio contains examples of my testing work, team projects and personal learning projects.
+I am currently looking for a Junior QA Engineer or Software Tester position where I can continue developing my automation skills.
 
 ## 📌 Table of Contents
 - [About Me](#about-me)
@@ -20,10 +20,11 @@ My strongest areas are structured test documentation, requirements analysis, cle
 - [Course Work](#course-work) (archive)
     
 ## About me
-I am a Junior QA Engineer and a career changer, currently building my career in software testing.
-I came to QA after working in a different field and found that testing suits me because it combines analytical thinking, structure, attention to detail, and practical problem-solving.
-I have practical experience from a QA internship, freelance/crowdtesting tasks, and a completed team automation project with Playwright and TypeScript. My experience includes manual web and mobile testing, API testing with Postman and Swagger, test documentation, bug reporting, basic SQL checks, Git, GitHub, Pull Requests, and code review.
-I am currently looking for a Junior QA / Software Tester role where I can contribute to product quality and continue growing in test automation.
+
+Before moving into software testing, I worked in law enforcement and security. Checking information, following procedures and documenting findings were part of my everyday work.
+I became interested in QA because I enjoy investigating problems and understanding why something goes wrong.
+I started with manual testing and later gained experience with API testing and UI automation. I completed a team project using Playwright and TypeScript and continue learning through practical projects.
+Most recently, I explored accessibility testing after discovering a text contrast issue while browsing a website.
 
  ## Resume
  📄 **CV (Markdown)**  
