@@ -32,6 +32,7 @@ Most recently, I explored accessibility testing after discovering a text contras
 
 📥 **CV (PDF)**  
 👉 [Download CV (PDF)]([https://drive.google.com/file/d/1i0RGs_ngL9h7n7u8TpTRIKOnTk1OCik7/view?usp=sharing])
+
 🔗 **LinkedIn**  
 👉 [linkedin.com/in/nathalierodi](https://www.linkedin.com/in/nathalierodi/)
 
