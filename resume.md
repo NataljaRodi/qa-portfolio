@@ -1,178 +1,146 @@
 # Natalja Rodionova
 
-### Junior QA Engineer | Manual QA | API Testing | Playwright Automation Trainee
+### Junior QA Engineer | Manual & Automation Testing
 
-Helsinki, Finland  
-+358417517830  
-nathalierodi94@gmail.com  
-[LinkedIn](https://www.linkedin.com/in/nathalierodi/)  
-[GitHub Portfolio](https://github.com/NataljaRodi/qa-portfolio)
+Helsinki, Finland | Finnish citizen  
+nathalierodi94@gmail.com
+
+[LinkedIn](https://www.linkedin.com/in/nathalierodi/) | [GitHub Portfolio](https://github.com/NataljaRodi/qa-portfolio)
 
 ---
 
 ## Professional Summary
 
-Junior QA Engineer with practical experience in manual web/mobile testing, API testing with Postman, test documentation, bug reporting, and basic SQL.
-Experienced in functional, regression, exploratory, and smoke testing; able to create test cases and checklists, validate API responses, and report defects with clear reproduction steps.
-Completed a team automation project focused on Jenkins UI testing with Playwright and TypeScript, using GitHub workflow, branches, Pull Requests, and code review.
+Junior QA Engineer with practical experience in manual web and mobile testing through a QA internship and freelance projects.
+Experienced in testing user flows, validating REST APIs, creating test documentation and reporting reproducible defects.
+Completed a team automation project using Playwright and TypeScript. Currently developing my automation skills and exploring how AI can support software testing.
 
 ---
 
-## Work Experience
+## QA & Technical Skills
 
-### Freelance QA Tester, uTest  
-**04/2025 – Present**
-
-- Performed manual functional, exploratory, and regression testing of web and mobile applications
-- Tested transaction-based flows according to provided requirements and test scenarios
-- Created test cases and checklists
-- Reported defects with clear steps to reproduce, expected results, and actual results
-- Performed testing on real devices and emulators
-
-### Intern Junior QA, UR dev  
-**01/2025 – 04/2025**
-
-- Tested REST APIs and validated JSON responses
-- Checked data consistency based on requirements
-- Created structured bug reports
-- Performed regression testing and fix verification
-- Worked with test documentation and requirements
-- Collaborated in an Agile development environment
-
-### Search Engine Evaluator, Telus  
-**2021 – 2022**
-
-- Evaluated search engine results for accuracy and relevance
-- Analyzed the logic and quality of algorithmic outputs
-- Strengthened attention to detail, analytical thinking, and structured evaluation skills
+- **Manual testing:** Functional, exploratory, regression and UAT-style testing
+- **Test documentation:** Test cases, checklists, bug reports and test scenarios
+- **API testing:** Postman, Swagger, REST APIs, JSON responses and HTTP status codes
+- **Automation:** Playwright, TypeScript (team and personal projects)
+- **Database:** Basic SQL queries, DBeaver
+- **Tools:** Jira, Confluence, Chrome DevTools, Git and GitHub
+- **Programming:** TypeScript, JavaScript and Python basics
 
 ---
 
-## Projects
+## QA Experience
 
-### Abra Market QA Project
+### Freelance QA Tester | uTest
+April 2025 – Present
 
-QA internship project for a B2B marketplace platform.
+- Test web and mobile applications across different devices and browsers.
+- Perform functional, exploratory, regression and UAT-style testing.
+- Test registration, authentication, checkout and payment flows.
+- Investigate and document defects with reproduction steps, expected and actual results, screenshots and video evidence.
 
-- Manual UI testing
-- API testing with Postman and Swagger
-- Test case and checklist creation
-- Bug reporting
+### QA Intern | URdev
+January 2025 – April 2025
+
+- Created test cases and checklists based on requirements.
+- Tested registration, login, shopping cart, payment and account flows.
+- Tested REST APIs using Postman and Swagger.
+- Validated HTTP status codes and JSON responses.
+- Reported defects and verified fixes.
+- Worked with developers in an Agile environment.
+
+---
+
+## QA Projects
+
+### Color Contrast Testing | 2026
+
+Personal learning project inspired by a text readability issue I discovered on a website.
+
+- Investigated CSS properties using Chrome DevTools.
+- Performed manual cross-browser testing.
+- Explored WCAG color contrast requirements.
+- Created local HTML examples with and without the defect.
+- Practiced accessibility testing using Playwright, TypeScript and axe-core with AI assistance.
+
+[View project](accessibility-color-contrast/README.md)
+
+### Jenkins UI Automation | 2026
+
+Team automation training project.
+
+- Created test cases from user stories and acceptance criteria.
+- Wrote automated UI tests using Playwright and TypeScript.
+- Worked with locators, assertions and test data.
+- Debugged tests and reviewed test results.
+- Used Git branches, pull requests and code reviews.
+
+[View project](automation-testing/README.md)
+
+### Abra Market | 2025
+
+QA internship project for a B2B marketplace.
+
+- Manual UI and API testing
+- Test documentation
 - Requirements analysis
+- Defect reporting
 - Basic database validation
 
-Project: [Abra Market QA Project](https://github.com/NataljaRodi/abra-market-qa-project)
-
-### Jenkins UI Automation Project with Playwright
-
-Team training automation project focused on Jenkins UI testing.
-
-- Created test cases from user stories and acceptance criteria
-- Wrote automated UI tests with Playwright and TypeScript
-- Used Playwright locators and assertions
-- Prepared and organized test data
-- Created branches and Pull Requests
-- Received and applied code review feedback
-
-Project details: [Automation Testing](automation-testing/README.md)
+[View project](https://github.com/NataljaRodi/abra-market-qa-project)
 
 ---
 
-## Skills & Tools
+## Earlier Experience
 
-### Testing
+### Search Engine Evaluator | TELUS International
+2021 – 2022
 
-- Manual testing
-- Web and mobile application testing
-- Functional testing
-- Regression testing
-- Exploratory testing
-- Smoke testing
-- Test case creation
-- Checklist creation
-- Bug reporting
-- Requirements analysis
-- API testing
-- Basic database validation
+Assessed search result relevance and quality using detailed rating guidelines.
 
-### Tools
+### Police Officer | Lithuanian Police
+2019 – 2020
 
-- Jira
-- Postman
-- Swagger
-- GitHub / Git
-- DevTools
-- DBeaver
-- Figma
-- Playwright
+Prepared official documents, checked records and handled sensitive information.
 
-### Technical Knowledge
+### Security Guard | Ignalina Nuclear Power Plant
+2015 – 2019
 
-- Basic SQL
-- TypeScript basics
-- JavaScript basics
-- Basic Python
-- Playwright basics
-- Understanding of Agile / Scrum processes
-- GitHub workflow: branches, commits, Pull Requests, code review
+Followed strict safety procedures in a highly regulated environment.
+
+### Secretary / Data Entry Assistant | Visatex
+2013 – 2014
+
+Entered employee work data into company systems for payroll calculations.
 
 ---
 
 ## Education
 
-### Bachelor of Law  
+**Bachelor of Law**  
 Utena University of Applied Sciences, Lithuania  
 2016 – 2020
 
-### Border Guard Qualification  
-Border Guard School, Lithuania  
-2013 – 2015
+**Border Guard Professional Qualification**  
+Lithuania | 2014 – 2015
 
-### Computing Equipment Assembler  
-Technology and Business Vocational Education and Training Centre, Lithuania  
-2010 – 2013
+**Computing Equipment Assembler, Level 4**  
+Lithuania | 2010 – 2013
 
 ---
 
-## Courses / Certifications
+## Professional Development
 
-### Software Testing  
-QA Learning Course  
-2024 – 2025
-
-Covered topics:
-
-- Software testing fundamentals
-- Test documentation
-- Bug reporting
-- API testing
-- SQL basics
-- Git / GitHub basics
-
-### Git and GitHub Fundamentals  
-Completed
-
-### Software Automation using UiPath Framework  
-Metropolia University of Applied Sciences  
-2025 – ongoing
-
-### JavaScript / TypeScript Test Automation Practice  
-RedRover School  
-Completed
-
-Focus:
-
-- Playwright
-- TypeScript
-- UI automation
-- GitHub workflow
-- Pull Requests and code review
+- Robot Framework — Metropolia Open UAS, 2026 (ongoing)
+- Test Automation with JavaScript — RedRover School, 2026
+- Manual Software Testing — 2024–2025
+- Git and GitHub Fundamentals — Completed
 
 ---
 
 ## Languages
 
-- English — B2
-- Finnish — B1
+- English — B2+
+- Finnish — Intermediate (B1, YKI)
 - Lithuanian — Fluent
-- Russian — Fluent
+- Russian — Native
