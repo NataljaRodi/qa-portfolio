@@ -14,6 +14,7 @@ My strongest areas are structured test documentation, requirements analysis, cle
 - [Examples Of My Work](#projects)
   - [Abra Market QA Project](#abra-market-qa-project)
   - [Team QA Automation Project — Jenkins UI with Playwright](#team-qa-automation-project--jenkins-ui-with-playwright) 
+  - [Color Contrast Testing](#color-contrast-testing)
   - [SQL Practice](#sql)
   - [Crowdtesting Experience (uTest)](#utest--freelance)
 - [Course Work](#course-work) (archive)
@@ -115,6 +116,22 @@ My contribution includes creating test cases from user stories, writing automate
 - GitHub workflow: branches, Pull Requests, code review
 
 👉 [View project details](automation-testing/README.md)  
+
+### Color Contrast Testing
+
+A small personal project inspired by a text readability issue I found while browsing a website.
+
+I investigated the issue using Chrome DevTools and created two local HTML examples to explore accessibility testing with Playwright and axe-core.
+
+**What I practiced:**
+- Investigating CSS and text contrast issues
+- Understanding WCAG contrast requirements
+- Writing basic accessibility tests
+- Reviewing automated test results
+
+**Tools:** Playwright, TypeScript, axe-core, Chrome DevTools
+
+👉 [View project](accessibility-color-contrast/README.md)
 
 
 ### SQL
